@@ -1,0 +1,7 @@
+###make post 
+POST http://localhost:30664/posts 
+Content-Type: application/json
+
+{
+    "title":"First Post"
+}
